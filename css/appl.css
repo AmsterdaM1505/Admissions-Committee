@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+*{
+    box-sizing: border-box; /* Используем box-sizing: border-box для правильного расчета размеров элементов */
+    margin: 0; /* Убираем внешние отступы у всех элементов */
+    padding: 0; /* Убираем внутренние отступы у всех элементов */
+    font-family: 'poppins', sans-serif; /* Задаем шрифт для текста */
+}
+
+.main_sec {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+
+    background: url('background2.jpeg')no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.apl_right{
+    flex-direction: column;
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh;
+    background: blue;
+    background-position: center;
+    background-size: cover;
+    width: 80%;
+}
+
+.right_form{
+    flex-direction: row;
+    width: 70%;
+    height: 360px;
+    background: transparent; /* Прозрачный фон контейнера */
+    border: 2px solid rgba(255, 255, 255, 0.5); /* Устанавливаем границу с полупрозрачным белым цветом */
+    border-radius: 20px;
+    display: flex; /* Используем flex-контейнер для удобного позиционирования внутренних элементов */
+    justify-content: center; /* Выравниваем по центру по горизонтали */
+    align-items: center; /* Выравниваем по центру по вертикали */
+}
+
+.box{
+    gap: 40px;
+    flex-direction: column;
+    width: 50%;
+    display: flex; /* Используем flex-контейнер для удобного позиционирования внутренних элементов */
+    justify-content: center; /* Выравниваем по центру по горизонтали */
+    align-items: center; /* Выравниваем по центру по вертикали */
+}
+
+
+h2{
+    font-size: 2em;
+    color: #fff;
+    text-align: center;
+}
+
+select{
+    width: 65%;
+    border-bottom: 2px solid #fff;
+
+    background: transparent;
+}
+
+.text_block{
+    
+    width: 65%;
+    height: fit-content;
+}
+
+.text_block input{
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #fff;
+    width: 100%;
+}
+
+.apl_left{
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh;
+
+    background-position: center;
+    background-size: cover;
+    width: 20%;
+    background: gray;
+}
+
+.left_form{
+    flex-direction: column;
+    width: 100%;
+    height: 360px;
+    background: transparent; /* Прозрачный фон контейнера */
+    border: none;
+    display: flex; /* Используем flex-контейнер для удобного позиционирования внутренних элементов */
+    justify-content: center; /* Выравниваем по центру по горизонтали */
+    align-items: center; /* Выравниваем по центру по вертикали */
+}
+
+
+

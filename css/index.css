@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+/*css для страницы авторизации*/
+*{
+    box-sizing: border-box; /* Используем box-sizing: border-box для правильного расчета размеров элементов */
+    margin: 0; /* Убираем внешние отступы у всех элементов */
+    padding: 0; /* Убираем внутренние отступы у всех элементов */
+    font-family: 'poppins', sans-serif; /* Задаем шрифт для текста */
+}
+section{
+    display: flex; /* Используем flex-контейнер для удобного позиционирования */
+    justify-content: center; /* Выравниваем по центру по горизонтали */
+    align-items: center; /* Выравниваем по центру по вертикали */
+    min-height: 905px; /* Задаем минимальную высоту вьюпорта */
+    width: 100%; /* Задаем ширину на всю доступную область */
+
+    background-color: #fff;
+     /* Задаем масштабирование фонового изображения на всю доступную область */
+}
+
+
+
+
+.form-box{
+    position: relative; /* Задаем позицию относительно вьюпорта */
+    width: 400px;
+    height: 450px;
+    background: transparent; /* Прозрачный фон контейнера */
+    border: 2px solid black; /* Устанавливаем границу с полупрозрачным белым цветом */
+    border-radius: 20px;
+    display: flex; /* Используем flex-контейнер для удобного позиционирования внутренних элементов */
+    justify-content: center; /* Выравниваем по центру по горизонтали */
+    align-items: center; /* Выравниваем по центру по вертикали */   
+
+}
+.main{
+    display: block;
+    position: relative;
+    width: 800px;
+    height: 500px;
+    background: yellow;
+    /* padding: 100px;
+    border: 50px solid black; */
+}
+.block{
+    display: block;
+    position: absolute;
+    width: 150px;
+    height: 100px;
+}
+
+.main2{
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 20px;
+    flex-direction: column; /* Задаем вертикальное направление для элементов внутри контейнера */
+    justify-content: flex-end; /* Выравниваем элементы по нижнему краю контейнера */
+      /* gap: 20px;*/
+    align-items: center; /* Выравниваем элементы по центру по горизонтали */
+    position: relative; /* Задаем позицию относительно внешнего контейнера */
+    height: 500px;
+    width: 40%;
+    background: lightsalmon;
+}
+.bl{
+    display: block;
+    position: relative;
+    width: 150px;
+    height: 100px;
+}
+
+h2{
+    margin-top: 10px;
+    margin-bottom: -10px;
+    font-size: 2em;
+    color: black;
+    text-align: center;
+}
+.inputbox{
+    position: relative;
+    margin: 30px 0;
+    width: 310px;
+    border-bottom: 2px solid black; 
+}
+.inputbox label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    color: black;
+    font-size: rem;
+    pointer-events: none;
+    transition: .5s;
+}
+input:focus ~ label {
+    top: -5px;
+}
+input:valid ~ label {
+    top: -5px;
+}
+.inputbox input {
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: lem;
+    padding: 0 35px 0 5px;
+    color: black;
+}
+.inputbox ion-icon{
+    position: absolute;
+    right: 8px;
+    color: black;
+    font-size: 1.2em;
+    top: 20px;
+
+}
+.forget {
+    margin: -15px 0 15px;
+    font-size: .9em;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+}
+.forget label input{
+    margin-right: 3px;
+}
+.forget label a{
+    color: black;
+    text-decoration: none;
+}
+.forget label a:hover {
+    text-decoration: underline;
+}
+button{
+    width: 100%;
+    height: 40px;
+    border-radius: 40px;
+    background: lightgray;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: lenm;
+    font-weight: 600;
+} 
+
+.register{
+    font-size: .9em;
+    color: black;
+    text-align: center;
+    margin: 25px 0 10px;
+}
+.register p a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+.register p a:hover{
+    text-decoration: underline;
+}
+.main3{
+    padding-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    width: 400px;
+    height: 450px;
+    background: transparent;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.form{
+    justify-content: center;
+    align-items: center;
+}
+.text_block{
+    width: 80%;
+    height: fit-content;
+}
+.text_block input{
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid black;
+    width: 100%;
+}
+.but_reg{
+    width: 80%;
+    border-radius: 20px;
+    background: lightgray;
+    border: none;
+}
+
+.info{
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-top: 2px solid black; 
+}
+
+select{
+    width: 100%;
+    border-bottom: 2px solid black;
+
+    background: transparent;
+}
+
+.navbar-brand {
+    padding: 10px;
+    margin-top: -5px;
+}
+
+.container-fluid mb-4 navig {
+    padding: 0;
+}
+
+.form-group {
+    margin-bottom: 7px;
+}
+
+.my-nav {
+    margin-right: auto;
+}
+
+.container,.container-fluid,.container-lg,.container-md,.container-sm,.container-xl,.container-xxl {
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: auto;
+}
+
+.my-h1 {
+    margin-bottom: 0;
+}
